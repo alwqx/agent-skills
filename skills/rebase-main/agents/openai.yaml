@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rebase Main"
+  short_description: "压缩开发分支提交为单个精简 commit，rebase 到最新 main 并干净解决冲突后安全强推远端"
+  default_prompt: "使用 $rebase-main，将当前开发分支的多个提交压缩为一个精简提交，拉取最新 main 并执行 git rebase main（干净解决冲突且不带入非本分支代码），确认单提交位于最新 main 之上后安全强推到远端分支。"

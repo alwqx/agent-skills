@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post-Merge Cleanup"
+  short_description: "PR 合并后安全清理远程分支、本地开发 worktree 和本地开发分支"
+  default_prompt: "使用 $post-merge，在确认 PR 已合并且工作区干净后，清理对应的远程分支、本地开发 worktree 和本地开发分支，并记录原 HEAD 的 SHA。"
