@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review"
+  short_description: "审查当前分支相对 main 的代码改动，输出结构化 review 结果并在条件允许时发布到 GitHub PR comment"
+  default_prompt: "使用 $code-review，审查当前分支相对 main 基线分支的代码改动，输出按严重级别分组的 review 结果，并在存在已同步的 GitHub PR 时将结果发布到 PR comment。"
